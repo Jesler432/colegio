@@ -1,0 +1,544 @@
+   :root {
+           
+            --color-primario: #073e75;
+            --color-secundario: #044876;
+            --color-acento: #e74c3c;
+            
+      
+            --color-inicio: #60b3d1;
+            --color-historia: #2fac95;
+            --color-mision: #b4a368;
+            --color-oferta: #dfb8b5;
+            --color-carreras: #6fcbc7;
+            --color-instalaciones: #f4ecf7;
+            --color-docentes: #ce6c2f;
+            --color-contacto: #e6f2ff;
+            --color-galeria: #76f0d6;
+      
+            --color-texto: #333333;
+            --color-titulos: #2c3e50;
+            --color-enlaces: #3498db;
+            --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+            
+            --tamaño-titulo: 2.5rem;
+            --tamaño-subtitulo: 1.8rem;
+            --tamaño-texto: 1rem;
+            --tamaño-pequeño: 0.9rem;
+        }
+        
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: var(--fuente-principal);
+        }
+        
+        body {
+            line-height: 1.6;
+            color: var(--color-texto);
+            scroll-behavior: smooth;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: var(--tamaño-titulo);
+            color: var(--color-titulos);
+            margin-bottom: 15px;
+        }
+        
+        h2 {
+            font-size: var(--tamaño-subtitulo);
+            color: var(--color-titulos);
+            margin-bottom: 15px;
+        }
+        
+        h3 {
+            color: var(--color-titulos);
+            margin-bottom: 15px;
+        }
+        
+        p {
+            font-size: var(--tamaño-texto);
+            margin-bottom: 15px;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+       
+        nav {
+            background-color: var(--color-primario);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+        }
+        
+        .logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--color-secundario);
+        }
+        
+
+        section {
+            padding: 100px 0 40px;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+       
+        #inicio {
+            background-color: var(--color-inicio);
+            text-align: center;
+            padding-top: 120px;
+            min-height: 100vh;
+        }
+        
+        .banner {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            margin-bottom: 30px;
+            background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('ol.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .lema {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--color-secundario);
+            margin-top: 20px;
+        }
+        
+   
+        #historia {
+            background-color: var(--color-historia);
+        }
+        
+        .historia-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        .historia-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .historia-img {
+            flex: 1;
+            min-width: 300px;
+            height: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .historia-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+     
+        #mision-vision {
+            background-color: var(--color-mision);
+        }
+        
+        .mvv-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .mvv-item {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .mvv-item h3 {
+            color: var(--color-acento);
+        
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        
+     
+        #oferta-academica {
+            background-color: var(--color-oferta);
+        }
+        
+        .niveles-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .nivel {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .nivel h3 {
+            color: var(--color-acento);
+        }
+        
+      
+        #carreras {
+            background-color: var(--color-carreras);
+        }
+        
+        .carreras-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        
+        .carrera {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+            overflow: hidden;
+        }
+        
+        .carrera:hover {
+            transform: translateY(-5px);
+        }
+        
+        .carrera-img {
+            width: 100%;
+            height: 180px;
+            overflow: hidden;
+        }
+        
+        .carrera-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .carrera:hover .carrera-img img {
+            transform: scale(1.05);
+        }
+        
+        .carrera-info {
+            padding: 20px;
+        }
+        
+        .carrera h3 {
+            color: #00695c;
+            margin-bottom: 10px;
+        }
+        
+  
+        #instalaciones {
+            background-color: var(--color-instalacions);
+        }
+        
+        .instalaciones-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .instalacion {
+            background-color: rgb(177, 231, 170);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .instalacion-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .instalacion-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .instalacion-info {
+            padding: 15px;
+        }
+        
+      
+        #docentes {
+            background-color: var(--color-docentes);
+        }
+        
+        .docentes-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .docente {
+            text-align: center;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .docente-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 0 auto 15px;
+            border: 4px solid #e67e22;
+        }
+        
+        .docente-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+
+        #contacto {
+            background-color: var(--color-contacto);
+        }
+        
+        .contacto-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .info-contacto {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .info-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .info-item i {
+            margin-right: 10px;
+            color: #7f8c8d;
+        }
+        
+        .mapa {
+            height: 300px;
+            background-color: var(--color-secundario);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            background-image: url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .social-links {
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            background-color: #3b5998;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: #2d4373;
+        }
+        
+      
+        #galeria {
+            background-color: var(--color-galeria);
+        }
+        
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .galeria-item {
+            height: 200px;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .galeria-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .galeria-item:hover img {
+            transform: scale(1.05);
+        }
+        
+    
+        footer {
+            background-color: var(--color-primario);
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        
+ 
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+            
+            nav ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--color-primario);
+                padding: 10px 0;
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            }
+            
+            nav ul.active {
+                display: flex;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+                text-align: center;
+            }
+            
+            section {
+                padding: 120px 0 40px;
+                min-height: auto;
+            }
+            
+            .banner {
+                height: 50vh;
+            }
+            
+            .historia-content, .contacto-container {
+                flex-direction: column;
+            }
+            
+            .mvv-container, .niveles-container, .carreras-container,
+            .instalaciones-grid, .docentes-container, .galeria-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            :root {
+                --tamaño-titulo: 2rem;
+                --tamaño-subtitulo: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                width: 95%;
+            }
+            
+            .banner {
+                height: 40vh;
+                font-size: 1.2rem;
+            }
+            
+            .lema {
+                font-size: 1.2rem;
+            }
+            
+            :root {
+                --tamaño-titulo: 1.8rem;
+                --tamaño-subtitulo: 1.3rem;
+                --tamaño-texto: 0.9rem;
+            }
+        }
